@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-turn-endpoint-scorer"
+version = "0.1.0"
+description = "Evaluates voice-AI end-of-turn detection models against annotated transcripts using false-interrupt rate, response-delay latency, and missed-endpoint F1"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+voice-turn-endpoint-scorer = "voice_turn_endpoint_scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["voice_turn_endpoint_scorer*"]
